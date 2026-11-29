@@ -31,7 +31,7 @@ import (
 )
 
 const (
-	version   = "1.1.1"
+	version   = "1.1.2"
 	envPrefix = "SFTPGO_PLUGIN_EVENTSTORE_"
 )
 
